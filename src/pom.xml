@@ -14,6 +14,17 @@
     <version>1.0.0-SNAPSHOT</version>
     <name>dps</name>
 
+    <properties>
+        <!-- Security overrides for versions managed by spring-boot-dependencies (Boot 3.5.14).
+             Boot-managed entries take precedence over the dps-bom import, so they must be set here.
+             Remove each override once the Spring Boot parent ships a fixed version. -->
+        <tomcat.version>10.1.59</tomcat.version>
+        <spring-framework.version>6.2.19</spring-framework.version>
+        <micrometer.version>1.15.12</micrometer.version>
+        <rabbit-amqp-client.version>5.34.0</rabbit-amqp-client.version>
+        <jackson-bom.version>2.18.11</jackson-bom.version>
+    </properties>
+
     <url>https://github.com/bcgov/jag-dps</url>
 
     <repositories>

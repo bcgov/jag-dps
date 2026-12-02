@@ -18,7 +18,9 @@
         <springfox.version>3.0.0</springfox.version>
         <swagger-annotations.version>1.6.12</swagger-annotations.version>
         <jersey.version>3.1.3</jersey.version>
-        <jackson.version>2.18.6</jackson.version>
+        <jackson.version>2.18.11</jackson.version>
+        <!-- modules not covered by the jackson-core/databind advisories; unchanged -->
+        <jackson-modules.version>2.18.6</jackson-modules.version>
         <cxf.version>4.2.0</cxf.version>
         <log4j2.version>2.17.1</log4j2.version>
         <commons-lang3.version>3.18.0</commons-lang3.version>
@@ -47,12 +49,12 @@
         <springdoc-openapi.version>2.2.0</springdoc-openapi.version>
         <jaxb-api.version>2.3.1</jaxb-api.version>
         <jabx-impl.version>4.0.0</jabx-impl.version>
-        <tomcat-embed-core.version>11.0.21</tomcat-embed-core.version>
+        <tomcat-embed-core.version>10.1.59</tomcat-embed-core.version>
         <json.version>20231013</json.version>
-        <spring-webmvc.version>6.1.14</spring-webmvc.version>
+        <spring-webmvc.version>6.2.19</spring-webmvc.version>
         <snakeyaml.version>2.2</snakeyaml.version>
         <spring-redis.version>2.7.12</spring-redis.version>
-        <spring.version>6.2.11</spring.version>
+        <spring.version>6.2.19</spring.version>
     </properties>
 
     <dependencyManagement>
@@ -189,7 +191,7 @@
             <dependency>
                 <groupId>com.fasterxml.jackson.jaxrs</groupId>
                 <artifactId>jackson-jaxrs-base</artifactId>
-                <version>${jackson.version}</version>
+                <version>${jackson-modules.version}</version>
             </dependency>
             <dependency>
                 <groupId>com.fasterxml.jackson.core</groupId>
@@ -199,7 +201,7 @@
             <dependency>
                 <groupId>com.fasterxml.jackson.core</groupId>
                 <artifactId>jackson-annotations</artifactId>
-                <version>${jackson.version}</version>
+                <version>${jackson-modules.version}</version>
             </dependency>
             <dependency>
                 <groupId>com.fasterxml.jackson.core</groupId>
@@ -209,12 +211,12 @@
             <dependency>
                 <groupId>com.fasterxml.jackson.jaxrs</groupId>
                 <artifactId>jackson-jaxrs-json-provider</artifactId>
-                <version>${jackson.version}</version>
+                <version>${jackson-modules.version}</version>
             </dependency>
             <dependency>
                 <groupId>com.fasterxml.jackson.datatype</groupId>
                 <artifactId>jackson-datatype-joda</artifactId>
-                <version>${jackson.version}</version>
+                <version>${jackson-modules.version}</version>
             </dependency>
             <dependency>
                 <groupId>com.fasterxml.jackson.dataformat</groupId>
