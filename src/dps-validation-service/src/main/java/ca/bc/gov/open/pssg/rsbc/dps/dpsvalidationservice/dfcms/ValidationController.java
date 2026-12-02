@@ -102,9 +102,9 @@ public class ValidationController {
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_XML);
 
-        return new ResponseEntity(
-                CaseSequenceNumberResponse.errorResponse(),
-                headers, HttpStatus.OK);
+        return ResponseEntity.status(HttpStatus.OK)
+                .headers(headers)
+                .body(CaseSequenceNumberResponse.errorResponse());
     }
 
 }

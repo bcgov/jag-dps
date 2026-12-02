@@ -16,9 +16,7 @@
     <description>DPS Email Poller module</description>
 
     <properties>
-        <jedis.version>3.8.0</jedis.version>
-        <spring-redis.version>2.7.12</spring-redis.version>
-        <io.netty.version>4.1.133.Final</io.netty.version>
+        <io.netty.version>${netty.version}</io.netty.version>
     </properties>
 
     <repositories>
@@ -58,19 +56,16 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-redis</artifactId>
-            <version>${spring-redis.version}</version>
         </dependency>
 
         <dependency>
             <groupId>org.springframework.data</groupId>
             <artifactId>spring-data-redis</artifactId>
-            <version>${spring-redis.version}</version>
         </dependency>
 
         <dependency>
             <groupId>redis.clients</groupId>
             <artifactId>jedis</artifactId>
-            <version>${jedis.version}</version>
         </dependency>
 
         <dependency>
@@ -80,7 +75,7 @@
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <artifactId>spring-boot-starter-webmvc</artifactId>
         </dependency>
 
         <dependency>

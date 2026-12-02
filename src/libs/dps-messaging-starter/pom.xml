@@ -35,6 +35,13 @@
             <artifactId>jackson-databind</artifactId>
         </dependency>
 
+        <!-- Spring Boot 4 auto-configures Jackson 3 by default. This keeps a Jackson 2 ObjectMapper bean
+             (used by the RabbitMQ JSON converters). Deprecated in Boot 4.0, planned removal in 4.3. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-jackson2</artifactId>
+        </dependency>
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>

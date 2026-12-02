@@ -14,8 +14,6 @@
     <description>DPS Email Worker subscribes to queue and gets messages.</description>
 
     <properties>
-        <jedis.version>3.8.0</jedis.version>
-        <spring-redis.version>2.7.12</spring-redis.version>
     </properties>
 
     <repositories>
@@ -30,7 +28,7 @@
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <artifactId>spring-boot-starter-webmvc</artifactId>
         </dependency>
 
         <dependency>
@@ -54,7 +52,7 @@
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web-services</artifactId>
+            <artifactId>spring-boot-starter-webservices</artifactId>
         </dependency>
 
         <dependency>
@@ -215,13 +213,11 @@
         <dependency>
             <groupId>org.springframework.data</groupId>
             <artifactId>spring-data-redis</artifactId>
-            <version>${spring-redis.version}</version>
         </dependency>
 
         <dependency>
             <groupId>redis.clients</groupId>
             <artifactId>jedis</artifactId>
-            <version>${jedis.version}</version>
         </dependency>
 
         <dependency>
@@ -249,7 +245,6 @@
         <dependency>
             <groupId>io.netty</groupId>
             <artifactId>netty-codec</artifactId>
-            <version>4.1.133.Final</version>
         </dependency>
     </dependencies>
 

@@ -7,7 +7,7 @@ import org.junit.jupiter.api.TestInstance;
 import org.mockito.Mock;
 import org.mockito.Mockito;
 import org.mockito.MockitoAnnotations;
-import org.springframework.boot.autoconfigure.data.redis.RedisProperties;
+import org.springframework.boot.data.redis.autoconfigure.DataRedisProperties;
 import org.springframework.cache.CacheManager;
 import org.springframework.data.redis.connection.jedis.JedisConnectionFactory;
 
@@ -15,7 +15,7 @@ import org.springframework.data.redis.connection.jedis.JedisConnectionFactory;
 public class AutoConfigurationTest {
 
     @Mock
-    private RedisProperties redisProperties;
+    private DataRedisProperties redisProperties;
 
     private CacheAutoConfiguration autoConfiguration;
 
@@ -23,7 +23,7 @@ public class AutoConfigurationTest {
     public void init() throws Exception {
         MockitoAnnotations.initMocks(this);
         autoConfiguration = new CacheAutoConfiguration();
-        redisProperties = Mockito.mock(RedisProperties.class);
+        redisProperties = Mockito.mock(DataRedisProperties.class);
     }
 
     @Test
@@ -37,7 +37,7 @@ public class AutoConfigurationTest {
 
     @Test
     public void cluster_input_should_generate_jedisConnectionFactory() {
-        RedisProperties.Cluster cluster = Mockito.mock(RedisProperties.Cluster.class);
+        DataRedisProperties.Cluster cluster = Mockito.mock(DataRedisProperties.Cluster.class);
         Mockito.when(redisProperties.getCluster()).thenReturn(cluster);
         Mockito.when(redisProperties.getPassword()).thenReturn("password");
         JedisConnectionFactory jedisConnectionFactory = autoConfiguration.jedisConnectionFactory(redisProperties);
@@ -46,7 +46,7 @@ public class AutoConfigurationTest {
 
     @Test
     public void sentinel_input_should_generate_jedisConnectionFactory() {
-        RedisProperties.Sentinel sentinel = Mockito.mock(RedisProperties.Sentinel.class);
+        DataRedisProperties.Sentinel sentinel = Mockito.mock(DataRedisProperties.Sentinel.class);
         Mockito.when(sentinel.getMaster()).thenReturn("master");
         Mockito.when(redisProperties.getSentinel()).thenReturn(sentinel);
         Mockito.when(redisProperties.getPassword()).thenReturn("password");

@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.5.14</version>
+        <version>4.0.8</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>ca.bc.gov.open</groupId>
@@ -15,16 +15,15 @@
     <name>dps</name>
 
     <properties>
-        <!-- Security overrides for versions managed by spring-boot-dependencies (Boot 3.5.14).
+        <!-- Security overrides for versions managed by spring-boot-dependencies (Boot 4.0.8).
              Boot-managed entries take precedence over the dps-bom import, so they must be set here.
-             Remove each override once the Spring Boot parent ships a fixed version. -->
-        <tomcat.version>10.1.59</tomcat.version>
-        <spring-framework.version>6.2.19</spring-framework.version>
-        <micrometer.version>1.15.12</micrometer.version>
+             Verify the effective versions with `mvn dependency:tree` and remove an override once the
+             Spring Boot parent ships a version at or above it. -->
+        <tomcat.version>11.0.25</tomcat.version>
+        <spring-framework.version>7.0.11</spring-framework.version>
         <rabbit-amqp-client.version>5.34.0</rabbit-amqp-client.version>
-        <jackson-bom.version>2.18.11</jackson-bom.version>
-        <netty.version>4.1.137.Final</netty.version>
-        <spring-ws.version>4.1.4</spring-ws.version>
+        <netty.version>4.2.17.Final</netty.version>
+        <jackson-2-bom.version>2.21.7</jackson-2-bom.version>
     </properties>
 
     <url>https://github.com/bcgov/jag-dps</url>
