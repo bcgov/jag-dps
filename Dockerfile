@@ -88,6 +88,9 @@ RUN mvn clean package \
 ##############################################################################################
 FROM eclipse-temurin:17-jre-alpine
 
+# Pull in Alpine security fixes (busybox, openssl/libssl/libcrypto) published after the base image was built
+RUN apk upgrade --no-cache
+
 ARG DPS_SERVICE_NAME
 
 ENV HOME=/opt/app

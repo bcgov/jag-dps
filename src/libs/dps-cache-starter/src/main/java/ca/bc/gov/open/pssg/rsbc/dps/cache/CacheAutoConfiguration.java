@@ -1,6 +1,6 @@
 package ca.bc.gov.open.pssg.rsbc.dps.cache;
 
-import org.springframework.boot.autoconfigure.data.redis.RedisProperties;
+import org.springframework.boot.data.redis.autoconfigure.DataRedisProperties;
 import org.springframework.cache.CacheManager;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.ComponentScan;
@@ -27,7 +27,7 @@ public class CacheAutoConfiguration {
      * @return a JedisConnectionFactory
      */
     @Bean
-    public JedisConnectionFactory jedisConnectionFactory(RedisProperties properties) {
+    public JedisConnectionFactory jedisConnectionFactory(DataRedisProperties properties) {
 
         if(properties.getCluster() != null) {
             RedisClusterConfiguration redisClusterConfiguration = new RedisClusterConfiguration(properties.getCluster().getNodes());
@@ -54,7 +54,7 @@ public class CacheAutoConfiguration {
         return new JedisConnectionFactory(redisStandaloneConfiguration);
     }
 
-    private List<RedisNode> createSentinels(RedisProperties.Sentinel sentinel) {
+    private List<RedisNode> createSentinels(DataRedisProperties.Sentinel sentinel) {
 
         List<RedisNode> nodes = new ArrayList<>();
         for (String node : sentinel.getNodes()) {

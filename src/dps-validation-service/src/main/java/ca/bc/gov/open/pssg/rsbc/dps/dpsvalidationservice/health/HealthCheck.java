@@ -3,8 +3,8 @@ package ca.bc.gov.open.pssg.rsbc.dps.dpsvalidationservice.health;
 import ca.bc.gov.open.ords.dfcms.client.api.handler.ApiException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.boot.actuate.health.Health;
-import org.springframework.boot.actuate.health.HealthIndicator;
+import org.springframework.boot.health.contributor.Health;
+import org.springframework.boot.health.contributor.HealthIndicator;
 import org.springframework.stereotype.Component;
 
 import java.util.concurrent.Executors;
