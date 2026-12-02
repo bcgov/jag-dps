@@ -21,7 +21,8 @@
         <jackson.version>2.18.11</jackson.version>
         <!-- modules not covered by the jackson-core/databind advisories; unchanged -->
         <jackson-modules.version>2.18.6</jackson-modules.version>
-        <cxf.version>4.2.0</cxf.version>
+        <cxf.version>4.2.2</cxf.version>
+        <neethi.version>3.2.2</neethi.version>
         <log4j2.version>2.17.1</log4j2.version>
         <commons-lang3.version>3.18.0</commons-lang3.version>
         <apache.commons-io.version>1.3.2</apache.commons-io.version>
@@ -238,6 +239,11 @@
                 <groupId>com.brsanthu</groupId>
                 <artifactId>migbase64</artifactId>
                 <version>${migbase64.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.neethi</groupId>
+                <artifactId>neethi</artifactId>
+                <version>${neethi.version}</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.cxf</groupId>
