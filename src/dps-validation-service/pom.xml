@@ -5,12 +5,12 @@
     <parent>
         <artifactId>dps</artifactId>
         <groupId>ca.bc.gov.open</groupId>
-        <version>1.0.0-SNAPSHOT</version>
+        <version>0.6.3-SNAPSHOT</version>
     </parent>
 
     <groupId>ca.bc.gov.pssg.rsbc.dps</groupId>
     <artifactId>dps-validation-service</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>0.6.3-SNAPSHOT</version>
     <name>dps-validation-service</name>
     <description>DPS Validation Service module</description>
 
@@ -22,7 +22,7 @@
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <artifactId>spring-boot-starter-webmvc</artifactId>
         </dependency>
 
         <dependency>
@@ -177,6 +177,7 @@
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
+            <version>4.13.2</version>
         </dependency>
 
         <dependency>
@@ -187,7 +188,7 @@
         <dependency>
             <groupId>ca.bc.gov.open.pssg.rsbc</groupId>
             <artifactId>dfcms-ords-client</artifactId>
-            <version>1.0.0-SNAPSHOT</version>
+            <version>0.6.3-SNAPSHOT</version>
         </dependency>
 
         <dependency>
@@ -202,7 +203,7 @@
             <dependency>
                 <groupId>ca.bc.gov.open.pssg.rsbc</groupId>
                 <artifactId>dps-bom</artifactId>
-                <version>1.0.0-SNAPSHOT</version>
+                <version>0.6.3-SNAPSHOT</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
